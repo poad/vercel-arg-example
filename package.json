@@ -21,14 +21,14 @@
     "chalk-template": "^1.1.3"
   },
   "devDependencies": {
-    "@types/node": "^26.6.10",
+    "@types/node": "^26.6.11",
     "@vercel/ncc": "^0.45.0",
     "typescript": "^6.0.3"
   },
   "devEngines": {
     "packageManager": {
       "name": "pnpm",
-      "version": "12.26.0",
+      "version": "12.28.0",
       "onFail": "download"
     },
     "runtime": {
